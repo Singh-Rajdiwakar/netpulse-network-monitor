@@ -1,6 +1,6 @@
 # NetPulse Network Monitor
 
-[Portfolio](https://www.rajdiwakar.tech/) · [LinkedIn](https://www.linkedin.com/in/rajdiwakar-singh-b46a762b4/) · [GitHub](https://github.com/Singh-Rajdiwakar)
+[Portfolio](https://www.rajdiwakar.tech/) · [LinkedIn](https://www.linkedin.com/in/rajdiwakar-singh-b46a762b4/) · [Email](mailto:rajdiwakar5982@gmail.com) · [GitHub](https://github.com/Singh-Rajdiwakar)
 
 ## Update the existing Windows version
 
