@@ -1,6 +1,6 @@
 # NetPulse Network Monitor
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Click_to_Try-2ea44f?style=for-the-badge)](https://raw.githack.com/Singh-Rajdiwakar/netpulse-network-monitor/399ea02/NetPulse-Mint-Preview.html)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Click_to_Try-2ea44f?style=for-the-badge)](https://raw.githack.com/Singh-Rajdiwakar/netpulse-network-monitor/a7e005e0868c890db1252a0658d8d74356b02a4d/NetPulse-Mint-Preview.html)
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-2563eb?style=for-the-badge)](https://www.rajdiwakar.tech/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rajdiwakar-singh-b46a762b4/)
