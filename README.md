@@ -47,6 +47,10 @@ The new console uses console.html with locally embedded Inter and Montserrat fon
 
 Use Docker Compose v2 with Linux containers. Keep the default loopback binding. Local TLS expires after 90 days. For site TLS provide site-tls/cert.pem, key.pem and ca.pem readable by UID 10001. Include localhost and 127.0.0.1 in subject alternative names. Run python setup_keys.py once on a fresh site installation and docker compose -f compose.yaml -f site.yaml up -d --build --wait instead of start.py. This is a single-operator deployment. Before any wider rollout add per-user access controls, trusted HTTPS, retention, backups, audit, monitoring of the monitor itself, and site-specific capacity tests. Do not expose the local app to the public internet.
 
+## License
+
+Original project code is licensed under the MIT License; see [LICENSE](LICENSE). Bundled third-party assets, including Lucide icons and the Inter and Montserrat fonts, remain under their respective licenses. See `Lucide-LICENSE.txt`, `inter-LICENSE.txt` and `montserrat-LICENSE.txt`.
+
 ## Verification record
 
 Tested on Linux with FastAPI, an isolated PostgreSQL database and headless Chromium. Tests covered 1,000 authenticated device additions with simulated responses, batched reads and writes, duplicate IP handling, cycle checks, outage correlation, recovery and retirement. Browser checks covered the dashboard, inventory, filters, replay, topology controls, reports and exports. We checked six layouts at widths of 360, 390, 768, 1024, 1440, 1584 and 1920 pixels. A separate loopback run used the extracted package with a temporary TLS directory and test port. It verified certificate trust, the protected console, authenticated HTML and empty inventory, and an encrypted SNMPv3 sysUpTime read against a local agent. The installer copy and backup logic was exercised against a copy of the earlier release. Docker Compose configuration was validated. The Windows batch files and full stack on Windows were not run here. Actual site capacity, connectivity, notification delivery and network access require local validation.
