@@ -1,5 +1,7 @@
 # NetPulse Network Monitor
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Click_to_Try-2ea44f?style=for-the-badge)](https://raw.githack.com/Singh-Rajdiwakar/netpulse-network-monitor/main/NetPulse-Mint-Preview.html)
+
 [Portfolio](https://www.rajdiwakar.tech/) · [LinkedIn](https://www.linkedin.com/in/rajdiwakar-singh-b46a762b4/) · [Email](mailto:rajdiwakar5982@gmail.com) · [GitHub](https://github.com/Singh-Rajdiwakar)
 
 ## Update the existing Windows version
