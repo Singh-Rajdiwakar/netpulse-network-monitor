@@ -1,0 +1,41 @@
+name: netpulsecombined
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run python setup_keys.py}
+      POSTGRES_DB: pulse
+      APP_PASSWORD: ${APP_PASSWORD:?required}
+    volumes: ["data16:/var/lib/postgresql/data","./init.sh:/docker-entrypoint-initdb.d/01.sh:ro","./monitor.sql:/docker-entrypoint-initdb.d/02.sql:ro"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d pulse"]
+      interval: 5s
+      retries: 10
+      timeout: 4s
+  app:
+    build: .
+    env_file: [snmp.env]
+    sysctls:
+      net.ipv4.ping_group_range: "10001 10001"
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://pulse_writer:${APP_PASSWORD}@db/pulse
+      VIEW_KEY: ${VIEW_KEY:?required}
+      INGEST_KEY: ${INGEST_KEY:?required}
+    ports: ["127.0.0.1:8543:8000"]
+    volumes: ["./topology.json:/app/topology.json:ro","tls:/tls"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD","python","-c","import httpx,ssl; httpx.get('https://localhost:8000/ready',verify=ssl.create_default_context(cafile='/tls/ca.pem')).raise_for_status()"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+volumes:
+  data16:
+  tls:

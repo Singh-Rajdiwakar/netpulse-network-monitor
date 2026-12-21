@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,">
+<title>NetPulse · Network monitoring</title><style>/*CSS*/</style></head>
+<body><!--SPRITE-->
+<header>
+<button class="bare mob" id="menu" aria-label="Toggle navigation" aria-expanded="false">{{menu}}</button>
+<a class="logo" href="#overview"><svg viewBox="0 0 42 30" aria-hidden="true"><path d="M1 20H15L20 7 26 25 30 17H41" stroke="currentColor" stroke-width="3.3" stroke-linejoin="miter" fill="none"/></svg>NetPulse</a>
+<nav id="nav" aria-label="Main"><a href="#overview">Overview</a><a href="#devices">Devices</a><a href="#topology">Topology</a><a href="#incidents">Incidents</a><a href="#reports">Reports</a></nav>
+<div class="user"><button class="bare" id="find" aria-label="Find a device" title="Find a device (/)">{{search}}</button><button class="bare" id="bell" aria-label="Notifications">{{bell}}</button><button id="profile" aria-label="Operator settings">RS</button></div>
+</header>
+<main><div id="err" role="alert" hidden></div>
+<div id="workspace" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton large"></div></div></main>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="content"></div></dialog><div id="toast" hidden role="status"></div>
+<script>const fixture=/*FIXTURE*/;const offline=/*OFFLINE*/;</script><script>/*JS*/</script></body></html>

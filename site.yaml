@@ -1,0 +1,8 @@
+services:
+  app:
+    environment:
+      EXTERNAL_TLS: "1"
+    volumes:
+      - ./site-tls:/tls:ro
+    healthcheck:
+      test: ["CMD","python","-c","import httpx,ssl; httpx.get('https://localhost:8000/ready',verify=ssl.create_default_context(cafile='/tls/ca.pem')).raise_for_status()"]

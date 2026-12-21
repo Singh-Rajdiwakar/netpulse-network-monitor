@@ -1,0 +1,33 @@
+NETPULSE | WINDOWS
+
+A. Pehle se NetPulse-Sow / NetPulseCombined use kar rahe ho?
+
+1. Docker Desktop kholo. Engine running dikhe tab aage badho.
+2. NetPulse-Mint.zip par right-click > Extract All. Naye NetPulseCombined folder ko kholo.
+3. Update-Windows.bat double-click karo. Purane folder ka path check karo.
+   Default hai %USERPROFILE%\Downloads\NetPulse-Sow\NetPulseCombined
+   Sahi ho toh Enter. Warna purane NetPulseCombined folder ka poora path paste karke Enter.
+4. Update ke liye y aur Enter. Program edited files ka backup purane folder ke paas rakhega.
+   Purani .env, snmp.env, certificates aur database volume waise hi rahenge.
+5. Browser mein https://127.0.0.1:8543/console khulega. Zaroorat ho toh Ctrl+F5 dabao.
+   Agli baar PURANE folder se Start-Windows.bat chalao.
+
+B. Pehli baar Combined install kar rahe ho?
+
+Python aur Docker Desktop (Linux containers) chahiye. First build ke liye internet chahiye.
+Extract All karke NetPulseCombined folder mein Start-Windows.bat double-click karo.
+Pehle ka NetPulseRail port 8443 wala project alag hai. Usme ye update mat lagana.
+
+LOGIN
+Browser certificate ka SHA-256 terminal fingerprint se match karo.
+Username operator hai. Password clipboard option ke liye y + Enter, phir login par Ctrl+V.
+Password .env ka VIEW_KEY hai. Secrets share mat karna.
+
+DEMO
+Preview.html ko double-click karo. Isme network checks nahi hote.
+Installed app mein page title ke paas Live network > Simulator select karo.
+Live checks ke liye Live network > Add device. Sirf apne authorized private IPv4 addresses use karo.
+ipconfig: Wi-Fi ka Default Gateway router hai. IPv4 Address laptop hai.
+Router pehle add karo, phir laptop ka upstream wahi router select karo.
+
+See README.md for scaling, backups, SNMPv3 and troubleshooting.

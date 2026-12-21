@@ -1,0 +1,47 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+snmp.env
+targets.json
+
+# Local TLS/private-key material
+site-tls/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.log
+logs/
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and dependency artifacts
+build/
+dist/
+node_modules/
+
+# Local IDE and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.git/

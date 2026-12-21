@@ -1,0 +1,9 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+networkx==3.7
+plotly==7.2.0
+pandas==2.2.3
+psycopg[binary]==3.3.10
+httpx==0.28.1
+pysnmp==7.1.38
+cryptography==51.0.1
