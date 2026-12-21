@@ -1,5 +1,7 @@
 # NetPulse Network Monitor
 
+[Portfolio](https://www.rajdiwakar.tech/) · [LinkedIn](https://www.linkedin.com/in/rajdiwakar-singh-b46a762b4/) · [GitHub](https://github.com/Singh-Rajdiwakar)
+
 ## Update the existing Windows version
 
 If you already use NetPulse-Sow, keep its folder and extract this ZIP separately. Open Docker Desktop, wait for the engine, then run **Update-Windows.bat** in the newly extracted NetPulseCombined folder. The default destination is `%USERPROFILE%\Downloads\NetPulse-Sow\NetPulseCombined`. Press Enter to use that path or enter the path of the existing installation containing your .env. Confirm with y. Wait for the rebuild and sign in with your existing operator login. Press Ctrl+F5 at https://127.0.0.1:8543/console.
